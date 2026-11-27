@@ -1,0 +1,18 @@
+Workshop 1 - Pergjigjet
+Albin Ameti
+Varianti: C
+
+1. switch-i që jep vlerë
+a) Fillon në rreshtin 7 (double cmimi = switch (lloji) {).
+b) Për inputin e, ruan 0.80 në variablën cmimi, sepse 'E' është shkronjë e madhe pas toUpperCase.
+c) Programi nuk kompilohet. Switch-i që jep vlerë duhet të mbulojë çdo shkronjë të mundshme, dhe default e mbulon çdo gjë tjetër.
+
+2. Një kusht me && ose ||
+a) Rreshti 27: lloji == 'K' && fundjave.equals("po").
+b) true: K dhe po (kamion në fundjavë).
+c) false: K dhe jo, ose E dhe po. Mjafton që njëra pjesë të dalë false.
+
+3. Ndryshimi juaj
+a) Rreshti 3 (E në pyetje), rreshti 11 (case 'E'), rreshtat 25-29 (kushti për kamionin).
+b) E në switch që të ketë çmim. Kushti vjen pasi është lexuar fundjava, sepse duhet të dimë të dyja inputet, dhe para llogaritjes, që kamioni të mos marrë çmim.
+c) Input: e, 3, jo. Output: Për të paguar: 2,40 €
